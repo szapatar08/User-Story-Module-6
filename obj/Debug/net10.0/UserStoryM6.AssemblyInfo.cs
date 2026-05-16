@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UserStoryM6")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65dff3d64d655cdaf86615400bbe670989475b44")]
 [assembly: System.Reflection.AssemblyProductAttribute("UserStoryM6")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UserStoryM6")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
